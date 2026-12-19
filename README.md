@@ -18,6 +18,11 @@
   <img src="https://komarev.com/ghpvc/?username=tuanPeo27&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
+<p align="center">
+  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="Cute cat coding on a laptop" height="170" />
+  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" alt="Cute animated cat" height="170" />
+</p>
+
 ## About me
 
 - 🎓 Final-year Information Technology student at SaiGon University (SGU)
@@ -54,7 +59,14 @@
 </div>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=tuanPeo27&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub profile trophies" />
+  <!-- <img src="https://github-profile-trophy.vercel.app/?username=tuanPeo27&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub profile trophies" /> -->
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Animated snake eating GitHub contributions" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
 </div>
 
 <div align="center">
